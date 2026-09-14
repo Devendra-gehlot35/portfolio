@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+body{
+    font-family: "poppins " , sans-serif;
+}
+
+h1 , h2 {
+    font-family: "Roboto" , sans-serif;
+}
+
+@layer utilities{
+    .gradient{
+      background: linear-gradient(-45deg , #302b63, #00bf8f,#1cd8d2 );
+        /* background-size: 400% 400%;
+        animation: gradient 15s ease infinite; */
+    }
+}
+
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
