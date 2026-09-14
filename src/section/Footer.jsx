@@ -8,10 +8,10 @@ export default function Footer() {
 
   // Social Matrix setup with precise custom brand shadow drops
   const socials = [
-    { icon: <FaGithub />, link: "https://github.com", color: "#1cd8d2" },
-    { icon: <FaLinkedinIn />, link: "https://linkedin.com", color: "#00bf8f" },
-    { icon: <FaXTwitter />, link: "https://x.com", color: "#ffffff" },
-    { icon: <FaInstagram />, link: "https://instagram.com", color: "#45d483" },
+    { icon: <FaGithub />, link: "https://github.com/Devendra-gehlot35", color: "#1cd8d2" },
+    { icon: <FaLinkedinIn />, link: "https://www.linkedin.com/feed/", color: "#00bf8f" },
+    { icon: <FaXTwitter />, link: "https://x.com/home", color: "#ffffff" },
+    { icon: <FaInstagram />, link: "https://www.instagram.com/mrdevendragehlot/", color: "#45d483" },
   ];
 
   return (

@@ -23,23 +23,14 @@ const projectsData = [
     color: "#1cd8d2",
   },
   {
-    title: "Portfolio Website",
+    title: "Portfolio",
     description:
       "Highly interactive animated system layout engineered for developer tracking showcases via React framing engine states, precise timeline mechanics and custom physics triggers.",
     tech: ["React", "Framer Motion", "Tailwind"],
-    github: "#",
-    demo: "#",
+    github: "https://github.com/Devendra-gehlot35/portfolio",
+    demo: "https://portfolio-zeta-mocha-10.vercel.app/",
     color: "#45d483",
-  },
-  {
-    title: "Task Manager",
-    description:
-      "Productivity dashboard engine tracking live draggable priority tracks, robust authorization modules and automated socket state real-time updates.",
-    tech: ["React", "Express", "MongoDB", "Socket.io"],
-    github: "#",
-    demo: "#",
-    color: "#302b63",
-  },
+  }
 ];
 
 export default function Projects() {
@@ -61,7 +52,7 @@ export default function Projects() {
   };
 
   return (
-    <div ref={containerRef} className="relative bg-black">
+    <div ref={containerRef} className="relative bg-black" id="projects">
       {/* ================= DESKTOP STICKY HORIZONTAL VIEW ================= */}
       <div className="hidden lg:block h-[300vh]">
         <div className="sticky top-0 h-screen overflow-hidden flex flex-col justify-center py-12">

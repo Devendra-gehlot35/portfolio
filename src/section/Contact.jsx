@@ -97,7 +97,7 @@ export default function PremiumContactSection() {
 
   return (
     <section
-      id="contact-section"
+      id="contact"
       className="relative min-h-screen bg-[#030712] overflow-hidden flex items-center justify-center py-20 px-4 sm:px-8 font-sans border-t border-white/5"
     >
       {/* 🌟 BACKGROUND GRID & SCANLINE EFFECTS */}

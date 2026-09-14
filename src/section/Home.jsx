@@ -90,8 +90,8 @@ export default function Home() {
   }, []);
 
   const socials = [
-    { Icon: FaXTwitter, label: "X", href: "https://twitter.com/DevendraGehlot", color: "#ffffff" },
-    { Icon: FaLinkedin, label: "LinkedIn", href: "https://linkedin.com/DevendraGehlot", color: "#00bf8f" },
+    { Icon: FaXTwitter, label: "X", href: "https://x.com/home", color: "#ffffff" },
+    { Icon: FaLinkedin, label: "LinkedIn", href: "https://www.linkedin.com/feed/", color: "#00bf8f" },
     { Icon: FaGithub, label: "GitHub", href: "https://github.com/Devendra-gehlot35", color: "#1cd8d2" },
   ];
 

@@ -12,6 +12,7 @@ import {
   SiTailwindcss,
   SiTypescript,
 } from "react-icons/si";
+import { TbBrandCpp } from "react-icons/tb";
 
 export default function Skills() {
   const skills = [
@@ -22,10 +23,9 @@ export default function Skills() {
     { icon: <SiTailwindcss />, name: "Tailwind CSS", color: "#38bdf8" },
     { icon: <SiFastapi />, name: "FastAPI", color: "#059669" },
     { icon: <SiPython />, name: "Python", color: "#3776ab" },
-    { icon: <SiDocker />, name: "Docker", color: "#2496ed" },
     { icon: <DiNodejsSmall />, name: "Node.js", color: "#539e43" },
     { icon: <SiMongodb />, name: "MongoDB", color: "#13aa52" },
-    { icon: <SiAngular />, name: "Angular", color: "#dd0031" },
+    { icon: <TbBrandCpp  />, name: "c++", color: "#2496ed" },
   ];
 
   // Animation parameters for container layout grid child elements
