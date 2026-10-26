@@ -1,12 +1,12 @@
 import React, { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { IoCloseSharp, IoCheckmarkCircleSharp } from "react-icons/io5";
-import { 
-  FiChevronDown, 
-  FiSend, 
-  FiUser, 
-  FiMail, 
-  FiLayers, 
+import {
+  FiChevronDown,
+  FiSend,
+  FiUser,
+  FiMail,
+  FiLayers,
   FiMessageSquare,
   FiTerminal,
   FiShield,
@@ -114,23 +114,12 @@ export default function PremiumContactSection() {
 
       {/* 🌟 MAIN SPLIT CONTAINER */}
       <div className="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-        
+
         {/* ================= LEFT SIDE: FLOATING CONTENT ================= */}
         <div className="lg:col-span-6 space-y-8 text-left">
-          
-          {/* Status Badge */}
-          <motion.div 
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#1cd8d2]/30 bg-[#1cd8d2]/10 text-[#1cd8d2] text-xs font-mono tracking-widest uppercase shadow-[0_0_20px_rgba(28,216,210,0.15)]"
-          >
-            <span className="w-2 h-2 rounded-full bg-[#1cd8d2] animate-ping" />
-            <span>NODE_STATUS: ONLINE // READY FOR COLLAB</span>
-          </motion.div>
 
           {/* Heading */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -150,7 +139,7 @@ export default function PremiumContactSection() {
 
           {/* Floating Feature Cards */}
           <div className="space-y-4 pt-2">
-            
+
             {/* Floating Card 1 */}
             <motion.div
               animate={{ y: [-4, 4, -4] }}
@@ -226,7 +215,7 @@ export default function PremiumContactSection() {
             <div className="absolute -top-12 -right-12 w-36 h-36 bg-[#1cd8d2]/15 rounded-full blur-2xl pointer-events-none" />
 
             <form ref={formRef} onSubmit={handleSendEmail} className="space-y-5">
-              
+
               {/* Input: Name */}
               <div className="space-y-1.5">
                 <label className="flex items-center gap-1.5 text-[11px] font-mono font-bold tracking-widest text-slate-400 uppercase">
@@ -263,11 +252,10 @@ export default function PremiumContactSection() {
 
                 <div
                   onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                  className={`w-full min-h-[48px] px-4 py-2.5 rounded-xl border bg-white/[0.03] flex flex-wrap items-center justify-between gap-2 text-sm cursor-pointer transition-all duration-300 ${
-                    isDropdownOpen
-                      ? "border-[#1cd8d2] bg-white/[0.08] shadow-[0_0_15px_rgba(28,216,210,0.15)]"
-                      : "border-white/10 hover:border-white/20"
-                  }`}
+                  className={`w-full min-h-[48px] px-4 py-2.5 rounded-xl border bg-white/[0.03] flex flex-wrap items-center justify-between gap-2 text-sm cursor-pointer transition-all duration-300 ${isDropdownOpen
+                    ? "border-[#1cd8d2] bg-white/[0.08] shadow-[0_0_15px_rgba(28,216,210,0.15)]"
+                    : "border-white/10 hover:border-white/20"
+                    }`}
                 >
                   {selectedServices.length === 0 ? (
                     <span className="text-slate-600 text-sm">
@@ -290,9 +278,8 @@ export default function PremiumContactSection() {
                     </div>
                   )}
                   <FiChevronDown
-                    className={`text-slate-400 text-lg transition-transform duration-300 ${
-                      isDropdownOpen ? "rotate-180 text-[#1cd8d2]" : ""
-                    }`}
+                    className={`text-slate-400 text-lg transition-transform duration-300 ${isDropdownOpen ? "rotate-180 text-[#1cd8d2]" : ""
+                      }`}
                   />
                 </div>
 
@@ -314,11 +301,10 @@ export default function PremiumContactSection() {
                             onClick={() =>
                               !isAlreadySelected && handleServiceSelect(service)
                             }
-                            className={`px-4 py-3 text-sm flex items-center justify-between transition-colors duration-200 cursor-pointer ${
-                              isAlreadySelected
-                                ? "text-slate-500 bg-white/[0.02] cursor-not-allowed"
-                                : "text-slate-300 hover:bg-white/10 hover:text-white"
-                            }`}
+                            className={`px-4 py-3 text-sm flex items-center justify-between transition-colors duration-200 cursor-pointer ${isAlreadySelected
+                              ? "text-slate-500 bg-white/[0.02] cursor-not-allowed"
+                              : "text-slate-300 hover:bg-white/10 hover:text-white"
+                              }`}
                           >
                             <span>{service}</span>
                             {isAlreadySelected && (

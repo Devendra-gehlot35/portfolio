@@ -63,7 +63,7 @@ export default function IntroAnimation({ onFinish }) {
     renderNodes();
 
     // ⏱️ EXACT TIMELINE LOGIC (3 Seconds Total)
-    
+
     // At 1 Second (1000ms): Show Center Cyber HUD Core
     const centerTimeout = setTimeout(() => {
       setShowCenter(true);
@@ -130,15 +130,9 @@ export default function IntroAnimation({ onFinish }) {
 
                   {/* Glowing Core Badge */}
                   <div className="relative z-10 flex flex-col items-center gap-2 p-6 rounded-full bg-slate-950/80 border border-[#1cd8d2]/50 backdrop-blur-xl shadow-[0_0_50px_rgba(28,216,210,0.3)]">
-                    <span className="text-[10px] tracking-[0.3em] text-[#00bf8f] uppercase font-bold">
-                      SYSTEM_ONLINE
-                    </span>
                     <h1 className="text-3xl sm:text-4xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-[#1cd8d2] via-[#00bf8f] to-cyan-300 drop-shadow-[0_0_15px_rgba(28,216,210,0.8)]">
-                      HELLO 👋
+                      HELLO
                     </h1>
-                    <span className="text-[11px] tracking-[0.25em] text-slate-400 font-semibold uppercase">
-                      DEVENDRA GEHLOT
-                    </span>
                   </div>
                 </motion.div>
               )}

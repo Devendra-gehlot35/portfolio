@@ -48,7 +48,7 @@ export default function Navbar() {
         setVisible(false);
       } else {
         setVisible(true);
-        
+
         if (timerId.current) clearTimeout(timerId.current);
         timerId.current = setTimeout(() => {
           setVisible(false);
@@ -56,7 +56,7 @@ export default function Navbar() {
       }
       lastscrollY.current = currentScrollY;
     };
-    window.addEventListener("scroll", handleScroll , { passive: true });
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => {
       window.removeEventListener("scroll", handleScroll);
       if (timerId.current) clearTimeout(timerId.current);
@@ -87,7 +87,7 @@ export default function Navbar() {
 
         <div className=" hidden lg:block ">
           <a
-            href="#Contact"
+            href="#contact"
             className=" bg-gradient-to-r from-pink-500 to-blue-500 px-5 py-2 rounded-full text-white font-medium hover:from-pink-600 hover:to-blue-600 
             transition-colors duration-300  shadow-lg hover:opacity-90 transition-opacity duration-300  "
           >
